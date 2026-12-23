@@ -1,9 +1,14 @@
 # Security policy
 
+> [!IMPORTANT]
+> krytis-prompter has moved to
+> [starlit-os/krytis-apps](https://github.com/starlit-os/krytis-apps), and this
+> repository gets no fixes. The report link below goes to the new repository.
+
 ## Reporting a vulnerability
 
 Report it privately through GitHub:
-[Security → Report a vulnerability](https://github.com/kitten-lily/krytis-prompter/security/advisories/new).
+[Security → Report a vulnerability](https://github.com/starlit-os/krytis-apps/security/advisories/new).
 Please don't open a public issue for it, and don't put a working exploit in a pull
 request.
 
@@ -15,7 +20,8 @@ with the next image that builds that release.
 
 ## Supported versions
 
-Only the latest release gets fixes. Releases are the `v*` tags.
+None in this repository. Fixes go into the latest `krytis-prompter-v*` release in
+[starlit-os/krytis-apps](https://github.com/starlit-os/krytis-apps/releases).
 
 ## What is in scope
 
