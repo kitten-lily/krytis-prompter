@@ -1,5 +1,13 @@
 # krytis-prompter
 
+> [!IMPORTANT]
+> **krytis-prompter has moved to
+> [starlit-os/krytis-apps](https://github.com/starlit-os/krytis-apps/tree/main/krytis-prompter).**
+> Development, issues and releases continue there, and Krytis builds it from there.
+> This repository is no longer maintained and gets no fixes. It keeps the original
+> signed commits and the `v0.1.0` and `v0.1.1` releases. The rest of this page is
+> kept as it was at the move.
+
 A standalone GTK4 provider for `org.gnome.keyring.SystemPrompter`, built for
 [krytis](https://github.com/starlit-os/krytis). It gives gnome-keyring, oo7 and
 other GCR clients a password/confirmation dialog in niri or another Wayland
